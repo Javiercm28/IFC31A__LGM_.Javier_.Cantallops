@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>ACT6-DNIconverter</title>
+    </head>
+    <body>
+        <h1>Act 6 - DNIconverter</h1>
+        <script>
+            function lletra_dni(numero){
+                var lletres = ("TRWAGMYFPDXBNJZSQVHLCKET");
+                var residu = (numero%23);
+                var lletra = (lletres.charAt(residu));
+                return lletra;
+            }
+
+            var num_DNI = (prompt("Introdueix el numero del teu DNI: "));
+            alert("La lletra del teu DNI és: "+ lletra_dni(num_DNI));
+        </script>
+    </body>
+</html>
